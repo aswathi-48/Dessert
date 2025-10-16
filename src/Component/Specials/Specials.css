@@ -1,0 +1,208 @@
+/* .specials-container {
+    padding: 60px 20px;
+    background-color: #fff7f1;
+    min-height: 100vh;
+    }
+    
+    .specials-heading {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #d35400;
+    margin-bottom: 40px;
+    }
+    
+    .specials-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    }
+    
+    .special-card {
+    background: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    width: 300px;
+    transition: transform 0.3s ease;
+    }
+    
+    .special-card:hover {
+    transform: scale(1.05);
+    }
+    
+    .special-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    }
+    
+    .special-title {
+    font-size: 1.5rem;
+    margin: 15px;
+    color: #8e44ad;
+    }
+    
+    .special-description {
+    font-size: 1rem;
+    margin: 0 15px 10px;
+    color: #555;
+    }
+    
+    .special-price {
+    font-size: 1.2rem;
+    margin: 0 15px 20px;
+    display: block;
+    color: #27ae60;
+    font-weight: bold;
+    }
+
+    .special-detail {
+        margin-top: 50px;
+        padding: 30px;
+        background: #fff3e6;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+        }
+        
+        .detail-image {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        margin: 20px 0;
+        border-radius: 8px;
+        }
+        
+        .detail-description {
+        font-size: 1.1rem;
+        margin-bottom: 20px;
+        color: #555;
+        }
+        
+        .video-wrapper {
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+        } */
+
+        .dessert-section {
+            padding: 60px 20px;
+            background-color: #fff7f1;
+            min-height: 100vh;
+          }
+          
+          .dessert-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #d35400;
+            margin-bottom: 40px;
+          }
+          
+          .dessert-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+          }
+          
+          .dessert-card {
+            background: #fff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            overflow: hidden;
+            width: 300px;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+          }
+          
+          .dessert-card:hover {
+            transform: scale(1.05);
+          }
+          
+          .dessert-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+          }
+          
+          .dessert-name {
+            font-size: 1.5rem;
+            margin: 15px;
+            color: #8e44ad;
+          }
+          
+          .dessert-summary {
+            font-size: 1rem;
+            margin: 0 15px 10px;
+            color: #555;
+          }
+          
+          .dessert-cost {
+            font-size: 1.2rem;
+            margin: 0 15px 20px;
+            display: block;
+            color: #27ae60;
+            font-weight: bold;
+          }
+          
+          /* Detail Section */
+          .dessert-details {
+            margin-top: 60px;
+            padding: 30px;
+            background: #fff3e6;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+          }
+          
+          /* Row Flex Containers */
+          .dessert-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 40px;
+          }
+          
+          .top-detail .dessert-img-box {
+            flex: 1;
+          }
+          
+          .top-detail .dessert-info-box {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+          }
+          
+          .bottom-detail .dessert-full-desc {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            font-size: 1.1rem;
+            color: #555;
+          }
+          
+          .bottom-detail .dessert-video-box {
+            flex: 1;
+          }
+          
+          .dessert-full-image {
+            width: 100%;
+            max-width: 500px;
+            height: 450px;
+            border-radius: 8px;
+          }
+          
+          .dessert-info-summary {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: #555;
+          }
+          
+          /* Responsive Adjustments */
+          @media (max-width: 768px) {
+            .dessert-row {
+              flex-direction: column;
+            }
+          }
+          

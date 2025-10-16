@@ -16,7 +16,7 @@ const Navbar = () => {
       {/* <div className="logo">Dessert Delight</div> */}
       <div className="logo">
         <Link to="/">
-          <img src="/Images/logodessert.png" alt="Dessert Delight Logo" className="logo-img" />
+          <img src="/Images/navicon.png" alt="Dessert Delight Logo" className="logo-img" />
         </Link>
       </div>
 

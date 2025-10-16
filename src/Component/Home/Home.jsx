@@ -146,12 +146,12 @@ const Home = () => {
       </section> */}
       <section className="hero">
         <video autoPlay muted loop playsInline className="hero-video">
-          <source src="/Videos/home.mp4" type="video/mp4" />
+          <source src="/Videos/mac.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
         <h1>
-          🍰 Welcome to{" "}
-          <span style={{ color: "#f9877cff", textShadow: "2px 2px #fd5849ff" }}>
+           Welcome to{" "}
+          <span style={{ color: "rgb(225 176 171)", textShadow: "rgb(119 82 79) 2px 2px" }}>
             SweetTreats
           </span>
         </h1>
@@ -160,7 +160,7 @@ const Home = () => {
           we’ve got your sweet cravings covered.
         </p>
         <button
-          style={{ backgroundColor: "#ff6f61" }}
+          style={{ backgroundColor: "rgb(212 171 167)" }}
           className="order-btn"
           onClick={() => {
             document
